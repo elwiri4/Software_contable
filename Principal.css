@@ -1,0 +1,229 @@
+.Caja1{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+}
+
+
+
+
+.BarraIzquierda{
+    background-color: rgb(255, 255, 255);
+    height: 1100px;
+    width: 400px;
+    box-shadow: 3px 3px 10px rgb(133, 133, 133);
+    border-radius: 5px;
+}
+
+.BarraIzquierda :hover{
+    transform: scale(1.2);
+    height: 70px;
+    box-shadow: 3px 3px 10px rgb(133, 133, 133);
+    border-radius: 10px;
+}
+
+.CuadritosInicio1{
+    color: black;
+    width: auto;
+    height: 70px;
+    display: block;
+    text-align: center;
+    font-size: 30px;
+    text-decoration: none;
+    box-shadow: 3px 3px 10px rgb(133, 133, 133);
+    border-radius: 10px;
+    background-color: rgb(89, 89, 235);  
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.CuadritosInicioContenedor2{
+    color: black;
+    width: auto;
+    height: 70px;
+    display: block;
+    text-align: center;
+    font-size: 30px;
+    text-decoration: none;
+    box-shadow: 3px 3px 10px rgb(133, 133, 133);
+    border-radius: 10px;
+    background-color: rgb(252, 252, 252);  
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    margin-right: 20px;
+}
+
+
+
+
+
+
+
+.IconosCuadritos{
+    font-size: 70px;
+    margin-top: 1px;
+    pointer-events: none;
+    color: rgb(255, 255, 255);
+    margin-right: 50px;
+    
+}
+
+.CuadritosInicio2{
+    pointer-events: none;
+    font-size: 40px;
+    color: rgb(255, 255, 255);
+    margin-right: 110px;
+}
+
+.IconosCuadritos2{
+    font-size: 70px;
+    margin-top: 1px;
+    pointer-events: none;
+    color: rgb(0, 30, 255);
+    margin-right: 50px;
+}
+
+
+.CuadritosInicio3{
+    pointer-events: none;
+    color: rgb(0, 0, 0);
+    font-size: 17px;
+    margin-right: 90px;
+}
+
+
+
+
+
+
+
+
+
+.CajaDelInput{
+    width: 100%;
+    height: 70px;
+    
+    
+}
+
+.BarraInput{
+    height: 35px;
+    width: 590px;
+    margin-left: 300px;
+    border-radius: 100px;
+    margin-top: 10px;
+    border: 2px rgb(215, 215, 215) solid;
+    font-size: 20px;
+}
+.BarraBoton{
+    position: absolute;
+    height: 40px;
+    width: 65px;
+    border-radius: 100px;
+    margin-top: 10px;
+    margin-left: 5px;
+    border: 2px rgb(215, 215, 215) solid;
+    font-size: 15px;
+}
+
+
+.CuadroCentral{
+    width: 1500px;
+    height: 800px;
+    background-color: rgb(255, 255, 255);
+    margin-top: 100px;
+    margin-left: 100px;
+
+    
+   
+    
+}
+.Fila1{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-left: 50px;
+}
+.Fila2{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-top: 40px;
+    margin-left: 50px;
+}
+.Fila3{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-top: 40px;
+    margin-left: 50px;
+}
+
+.Cuadritos{
+    background-color: rgb(255, 255, 255);
+    width: 250px;
+    height: 250px;
+    box-shadow: 3px 3px 10px rgb(133, 133, 133);
+    border-radius: 10px;
+    
+}
+
+
+.Cuadritos2{
+    color: black;
+    width: 200px;
+    height: 200px;
+    display: block;
+    text-align: center;
+    font-size: 30px;
+    text-decoration: none;
+    box-shadow: 3px 3px 10px rgb(133, 133, 133);
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    align-items: center;
+    justify-content: center;
+    
+
+}
+.Fila1 :hover{
+transform: scale(1.2);
+background-color: rgba(186, 191, 251, 0.462);
+box-shadow: 3px 3px 10px rgb(133, 133, 133);
+border-radius: 10px;
+}
+
+.Fila2 :hover{
+transform: scale(1.2);
+background-color: rgba(186, 191, 251, 0.462);
+box-shadow: 3px 3px 10px rgb(133, 133, 133);
+border-radius: 10px;
+}
+
+.Fila3 :hover{
+transform: scale(1.2);
+background-color: rgba(186, 191, 251, 0.462);
+box-shadow: 3px 3px 10px rgb(133, 133, 133);
+border-radius: 10px;
+}
+
+.Icono{
+    font-size: 130px;
+    margin-top: 1px;
+    pointer-events: none;
+    color: rgb(89, 89, 235);
+}
+
+.Cuadritos3{
+    pointer-events: none;
+    font-size: 25px;
+}
+
+.Cuadritos4{
+    color: black;
+    display: block;
+    text-align: center;
+    font-size: 37px;
+    text-decoration: none;
+}
+
+
+
